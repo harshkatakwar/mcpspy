@@ -1,0 +1,24 @@
+{
+  "name": "mcpspy",
+  "version": "1.0.0",
+  "description": "Autonomous AI agent that benchmarks, profiles, and diagnoses performance bottlenecks in MCP servers.",
+  "main": "dist/index.js",
+  "bin": {
+    "mcpspy": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.4.1",
+    "cli-table3": "^0.6.5",
+    "chalk": "^4.1.2",
+    "commander": "^13.1.0",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.3"
+  }
+}
